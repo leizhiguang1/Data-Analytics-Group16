@@ -1,0 +1,15 @@
+# Local Claude Code config / memory — not part of the project
+.claude/
+
+# macOS
+.DS_Store
+
+# Chat export — local only, may contain private group chat content
+chat-history.html
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/

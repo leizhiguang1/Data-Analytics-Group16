@@ -1,0 +1,16 @@
+# Group16-final.ipynb — Parkinson's UPDRS severity prediction
+# Rebuild the environment to re-run the notebook top-to-bottom:
+#   python3 -m venv .venv
+#   .venv/bin/python -m pip install -r requirements.txt
+#   .venv/bin/jupyter lab        # then open Group16-final.ipynb
+# Datasets (parkinsons_updrs.data, train_data.txt) are in this folder;
+# the notebook auto-detects local vs Colab and finds them automatically.
+
+pandas==3.0.3
+numpy==2.4.6
+scikit-learn==1.8.0
+scipy==1.17.1
+joblib==1.5.3
+matplotlib
+seaborn
+jupyterlab
